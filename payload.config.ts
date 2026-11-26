@@ -39,11 +39,6 @@ const dirname = path.dirname(filename)
 
 export default buildConfig({
   sharp,
-  email: resendAdapter({
-  defaultFromAddress: process.env.EMAIL_FROM!,
-  defaultFromName: 'NOG Lab',
-  apiKey: process.env.RESEND_API_KEY!,
-}),
   serverURL: process.env.NEXT_PUBLIC_SERVER_URL ?? 'https://noglabkmu.org',
   debug: process.env.NODE_ENV !== 'production',
   admin: {
