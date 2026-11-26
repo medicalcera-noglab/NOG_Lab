@@ -18,8 +18,8 @@ const path = require('path')
 
 cloudinary.config({
   cloud_name: 'dj52fs4lo',
-  api_key: '297952429481913',
-  api_secret: 'JLS88RQVbqMwDU6sDFOFDickymQ',
+  api_key: process.env.CLOUDINARY_API_KEY,
+api_secret: process.env.CLOUDINARY_API_SECRET,
 })
 
 const DB_URL =
