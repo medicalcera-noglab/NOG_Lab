@@ -43,6 +43,7 @@ export const metadata: Metadata = {
     apple: [{ url: '/logo-192.png', sizes: '192x192', type: 'image/png' }],
     shortcut: '/logo-192.png',
   },
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://noglabkmu.org.com')
 }
 
 export default async function FrontendLayout({ children }: { children: React.ReactNode }) {
