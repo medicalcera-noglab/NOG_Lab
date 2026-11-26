@@ -17,7 +17,7 @@ const path = require('path')
 // ── Config ────────────────────────────────────────────────────────────────────
 
 cloudinary.config({
-  cloud_name: 'dj52fs4lo',
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
   api_key: process.env.CLOUDINARY_API_KEY,
 api_secret: process.env.CLOUDINARY_API_SECRET,
 })
